@@ -100,7 +100,7 @@ while i < 20538:
 	i += 1
 ```
 
-I basically just filtered the results so that it printed out all the flags that were in the format ***easyctf{}***. I got:
+I basically just filtered the results so that it printed out all the flags that were in the format **easyctf{}**. I got:
 
 ```
 easyctf{flrgxoazfdzlflagishwlgdhrsqu`aqhypibddxtelvqkwyyipciihevcpwahfd}
