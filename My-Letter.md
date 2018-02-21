@@ -42,6 +42,10 @@ So, I did some research and found that my terminal on mac can actually extract z
 ```
 7z x <pathway to>/myletter.docx -oout
 ```
-This gave me a folder called out. I opened it and found some suspicious stuff:
+This gave me a folder called out. I opened it and found some suspicious stuff - mainly the picture named "template". I opened the image and voila it was the flag.
+
+```
+easyctf{r3j3ct3d_4nd_d3jected}
+```
 
 
