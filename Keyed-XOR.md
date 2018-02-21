@@ -54,7 +54,7 @@ The result is:
 [22, 20, 3, 28, 17, 28, 19, 22, 7, 2, 2, 8, 11, 28, 4, 9, 21, 13, 21, 2, 21, 25, 17, 2, 27, 27, 29, 26, 13, 9, 20, 7, 12, 1, 22, 2, 6, 9, 14, 17, 2, 29, 9, 21, 27, 10, 17, 9, 25, 26, 21, 3, 5, 2, 14, 4, 10, 16, 6, 17, 3, 22, 25, 12, 26, 13, 3, 14, 17, 25, 17, 7, 21, 23, 24]
 ```
 
-So I put this in the previous code and the results were a little better. I still had a major problem: I only know one of the flags. I wasn't even sure if **Superhuman** was the only word that resulted in **easyctf{**! So I decided to just feed in every single key until I figure it out. I first decided to see if 'Superhuman was indeed the right first key.
+So I put this in the previous code and the results were a little better. I still had a major problem: I only know one of the flags. I wasn't even sure if **Superhuman** was the only word that resulted in **easyctf{**! So I decided to just feed in every single key until I figure it out. I first decided to see if Superhuman was indeed the right first key.
 
 ```
 from binascii import unhexlify
@@ -77,7 +77,7 @@ while i < 20538:
 	i += 1
 ```
 
-The result printed ***Superhuman*** so that was correct. Now I had to just find out what the second key word was. So, I just replaced the code with this:
+The result printed ***Superhuman*** so that was correct. Now I had to just find out what the second key word was. Essentially I would do the same thing I did to determine if Superhuman was the right word for the second word. This basically just means that **key = 'superhuman' + f** instead of just **f**. So, I just replaced the code with this:
 
 ```
 from binascii import unhexlify
@@ -224,7 +224,7 @@ easyctf{flv`yyazvbggflagishwlg`o~dsqef|tqhypibddxtakwgkwittpciihevcpweogr}
 threescore
 reached end
 ```
-Immediately the result for ***compensate*** stood out because the start was just a bunch of "flagflagflag" in the beginning. I tested that out it was correct:
+Immediately the result for ***compensate*** stood out because the start was just a bunch of "flagflagflag" in the beginning. I tested that out and it was correct:
 
 ```
 easyctf{flagflagflagflagishwlgwhaqsluhztqhypibddxtvlhrkjyqrtpciihevcpwrhxg}
