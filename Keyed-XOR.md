@@ -24,3 +24,6 @@ while i < 20538:
 ```
 
 This gave us **easyctf{** but nothing else. While looking at this code I was thinking, "Whats with all those spaces?" After asking my teammate he told me that this is what was printed when he opened the file. This struck me as odd because I know the XOR format is like **\x<hex>**. That means that our text editor is not able to view the characters. So, I wrote another program to work on this. 
+
+
+TO BE CONTINUED
